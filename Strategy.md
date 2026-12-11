@@ -30,7 +30,9 @@ low value card, up to maybe a Six or a Seven.
 
 * **Fours** &mdash; FINISH WRITING
 
-* **Fives** &mdash; FINISH WRITING
+* **Fives** &mdash; The advice I've gotten is to never split Fives, regardless 
+of the dealer's face up card. In most cases you should double down, unless the 
+dealer has an Ace or a ten card face up.
 
 * **Sixes** &mdash; Maybe split if the dealer has a low face up card up to and 
 including a Six, otherwise prefer to keep them together.
