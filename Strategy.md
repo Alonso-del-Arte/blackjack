@@ -30,11 +30,12 @@ low value card, up to maybe a Six or a Seven.
 otherwise hit.
 
 * **Fours** &mdash; Split only if the dealer is showing a Five or a Six, 
-otherwise hit.
+otherwise hit. Note that some casinos don't allow you to split Fours.
 
 * **Fives** &mdash; The advice I've gotten is to never split Fives, regardless 
-of the dealer's face up card. In most cases you should double down, unless the 
-dealer has an Ace or a ten card face up.
+of the dealer's face up card. The issue is moot if the casino does not allow you 
+to split Fours anyway. In most cases you should double down, unless the dealer 
+has an Ace or a ten card face up, otherwise simply hit.
 
 * **Sixes** &mdash; Maybe split if the dealer has a low face up card up to and 
 including a Six, otherwise prefer to keep them together.
