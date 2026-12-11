@@ -26,9 +26,11 @@ there's no immediate risk of going bust.
 who know better tend to say you should split if the dealer's face up card is a 
 low value card, up to maybe a Six or a Seven.
 
-* **Threes** &mdash; FINISH WRITING
+* **Threes** &mdash; Split if the dealer is showing a low card up to a Seven, 
+otherwise hit.
 
-* **Fours** &mdash; FINISH WRITING
+* **Fours** &mdash; Split only if the dealer is showing a Five or a Six, 
+otherwise hit.
 
 * **Fives** &mdash; The advice I've gotten is to never split Fives, regardless 
 of the dealer's face up card. In most cases you should double down, unless the 
