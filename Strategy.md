@@ -20,7 +20,9 @@ other than that you might want to occasionally lose some bets on purpose.
 Aces. A pair of Aces gets counted as 12 so that you don't bust, but if you hit 
 on that hand you run the risk of busting if you get a Ten or a royal card. The 
 worst case scenario for splitting Aces is that you get more Aces, but at least 
-there's no immediate risk of going bust.
+there's no immediate risk of going bust. While most casinos allow you to split 
+Aces, they generally do not allow you to split again if you were to get more 
+Aces on one or both hands after splitting.
 
 * **Twos** &mdash; I'm not sure there's much point to splitting Twos, but people 
 who know better tend to say you should split if the dealer's face up card is a 
