@@ -6,6 +6,11 @@ though I have observed a few hands at an actual casino. The content of this
 document is therefore mostly based on what I've read in books and seen on 
 YouTube videos and TV (mostly dramas but also some comedies).
 
+Although there is some mention of strategy in this exposition of the rules, the 
+focus of this document is on everything the players are alloweed to do under the 
+rules of the game, regardless of whether or not it's good strategy. For a 
+discussion of strategy, see [the strategy document](Strategy.md).
+
 The blackjack table has a distinctive design that can't be used for other games. 
 The table has verbiage giving one or two rules of the game and some information 
 about payouts. Some blackjack variants require variant tables, sometimes 
