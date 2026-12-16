@@ -1233,7 +1233,7 @@ public class HandTest {
     }
     
     @Test
-    public void testGetPlainBlackjack() {
+    public void testGetSettlementPlainBlackjack() {
         Wager wager = makeWager();
         Hand hand = new Hand(wager);
         PlayingCard card = CardStream.giveCard(REGULAR_PIP_CARD_PREDICATE);
