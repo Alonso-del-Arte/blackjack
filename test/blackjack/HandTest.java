@@ -1284,6 +1284,23 @@ public class HandTest {
     }
     
     @Test
+    public void testGetSettlementBetterScore() {
+        Wager wager = makeWager();
+        Hand hand = new Hand(wager);
+        PlayingCard card = CardStream.giveCard(TEN_CARD_PREDICATE);
+        PlayingCard tenCard = CardStream.giveCard(TEN_CARD_PREDICATE);
+        hand.add(card);
+        hand.add(tenCard);
+        Wager.Outcome expected = Wager.Outcome.BETTER_SCORE;
+        hand.markSettled(expected);
+        Wager.Settlement settlement = hand.getSettlement();
+        Wager.Outcome actual = settlement.getOutcome();
+        String message = "Outcome for settling " + hand.toString() 
+                + " should be " + expected.toString();
+        assertEquals(message, expected, actual);
+    }
+    
+    @Test
     public void testPrimaryConstructorRejectsNullWager() {
         String msg = "Constructor should reject null wager";
         Throwable t = assertThrows(() -> {
