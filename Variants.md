@@ -41,7 +41,7 @@ this game apart from other blackjack games is that a player can switch cards
 between hands. To compensate for this player advantage, the dealer doesn't bust 
 on 22.
 
-Upon sitting down at the blackjack switch table, a player makes two identical 
+Upon sitting down at the Blackjack Switch table, a player makes two identical 
 wagers. The dealer gives the player two pairs of cards for a total of four 
 cards.
 
