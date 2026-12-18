@@ -52,10 +52,10 @@ misunderstand and think "top" card refers to the card with the higher value.
 
 For example, suppose you get a Queen of Clubs and a Three of Diamonds in one 
 hand, with the Three of Diamonds as the top card of that hand, and an Eight of 
-Clubs and a Jack of Spades as the top card of that hand. In the latter hand, the 
-Jack of Spades is both the top card and the higher-valued card of the two, 
-whereas in the former the Three of Diamonds is the top card even though it has a 
-lower value than the first card of that hand.
+Clubs and a Jack of Spades, with the Jack of Spades as the top card of that 
+hand. In the latter hand, the Jack of Spades is both the top card and the 
+higher-valued card of the two, whereas in the former the Three of Diamonds is 
+the top card even though it has a lower value than the first card of that hand.
 
 Just as in regular blackjack, only the dealer may touch the cards. To request 
 the top cards be switched, say "switch" or make a switch hand signal to the 
